@@ -7,7 +7,7 @@ disable-model-invocation: true
 Work in rounds; wait for user answers before the next round.
 
 ## 0. Ground & lock frame
-- **Existing repo**: read entry docs (`README.md`, `AGENTS.md`, `CLAUDE.md`, `GLOSSARY.md`, ADRs, relevant code). Look up repo facts yourself; ask only decisions.
+- **Existing repo**: read entry & current-state docs (`README.md`, `AGENTS.md`, `CLAUDE.md`, `GLOSSARY.md`, current architecture docs or existing ADRs, relevant code). Look up repo facts yourself; ask only decisions.
 - **Lock frame**: state **Problem**, **Target Outcome**, and **Out of Scope** (1 line each). If ambiguous, confirm these before Step 1.
 - **Unfamiliar domain / greenfield**: gauge user familiarity. Separate **user values** (goals, risk floor, budget, priority) from **technical choices** (research, explain, recommend).
 

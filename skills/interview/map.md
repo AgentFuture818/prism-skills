@@ -16,9 +16,8 @@ Each node carries:
 - **Type**: `research` (facts) | `prototype` (runnable check) | `interview` (decision) | `debate` (stress-test) | `task` (prerequisite)
 - **Stakes**: 1-line reason it blocks downstream work
 
-## 3. Persist
-- **Configured tracker**: confirm with user, then create map issue + child nodes with blocking links.
-- **No tracker / non-SE**: write one `decision-map.md` with sections: `Destination`, `Graph`, `Settled` (decision + link), `Fog`, `Out of Scope`.
+## 3. Persist & stop
+- **Configured `gh project` / tracker**: confirm with user, then create map issue + child nodes with blocking links and run `gh project item-add`. Never commit temporary plan markdown into git.
+- **No remote tracker / non-SE**: write one gitignored `decision-map.md` with sections: `Destination`, `Graph`, `Settled` (decision + link), `Fog`, `Out of Scope`.
 
-## 4. Cadence
-Stop once the map is saved. Later sessions resolve one frontier node, log its verdict in `Settled`, graduate cleared `Fog` into new nodes, and stop.
+Stop once the map is saved.

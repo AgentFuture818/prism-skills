@@ -20,7 +20,7 @@ Inspect a design, plan, or code diff through orthogonal lenses. **One lens per c
 1. **Pin target & objective**:
    - Target: design path, branch diff (`git diff <base>...HEAD`), or uncommitted work (`git diff HEAD` + untracked files), excluding lockfiles and generated artifacts. Confirm non-empty.
    - Objective: collect originating spec, issue, PR/commit log, or 1-line user goal.
-   - Pointers: collect `AGENTS.md`, `CLAUDE.md`, `CODING_STANDARDS.md`, `GLOSSARY.md`, ADRs, and listed `Automated guardrails` if present.
+   - Pointers: collect `AGENTS.md`, `CLAUDE.md`, `CODING_STANDARDS.md`, `GLOSSARY.md`, CQRS current-state docs (or existing ADRs), and listed `Automated guardrails` if present.
 2. **One lens named** (e.g. `/audit systems`): read only that lens file and execute it.
 3. **Full audit**: select applicable lenses. If subagent spawning is unavailable, refuse full audit and ask the user to run one lens per fresh session (e.g. `/audit systems`). Otherwise dispatch **one fresh subagent per lens** in parallel with: target, objective, repo pointers, and the single lens text (inline or absolute path). Instruct each subagent to inspect surrounding files, callers, and related tests — never judge diff hunks alone.
 4. **Aggregate**: show each lens under its own heading verbatim. End with `BLOCKING` counts per lens. Keep axes separate; never rerank away a blocking defect.
